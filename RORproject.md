@@ -6,6 +6,6 @@
 >  http://localhost:3000/
 
 ## 本番環境リポジトリ
-　git remote set-url origin https://github.com/KawaiiKaede/RORproject.git
+　git remote set-url origin https://git.heroku.com/hidden-cliffs-84967.git
 > ## 作業環境リポジトリ
-> 　git remote set-url origin https://git.heroku.com/hidden-cliffs-84967.git
+> 　git remote set-url origin https://github.com/KawaiiKaede/RORproject.git
